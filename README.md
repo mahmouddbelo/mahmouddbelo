@@ -29,15 +29,6 @@ deployment that people use every day.
 | LLM-powered products | RAG pipelines, tool-using agents, evaluation of model outputs before release |
 | Production ML | Benchmarks before every model change, monitoring, fallbacks when a model or service fails |
 
-## Selected public projects
-
-| Project | Summary |
-|---|---|
-| [Robberydetectionnn](https://github.com/mahmouddbelo/Robberydetectionnn) | AI-powered robbery detection from video using computer vision |
-| [PyTorch_CNN](https://github.com/mahmouddbelo/PyTorch_CNN) | Cotton disease classification with a PyTorch CNN, served through Flask |
-| [Fruit-Classification-Using-MobileNetV2-](https://github.com/mahmouddbelo/Fruit-Classification-Using-MobileNetV2-) | Transfer learning with MobileNetV2 in a Streamlit application |
-| [Advanced_ML_Architectures](https://github.com/mahmouddbelo/Advanced_ML_Architectures) | SVM, decision tree, ANN and CNN compared on numerical and image data |
-
 ## Tech stack
 
 **Machine learning and AI**
