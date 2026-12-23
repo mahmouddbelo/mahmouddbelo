@@ -75,17 +75,6 @@ deployment that people use every day.
 ![Weaviate](https://img.shields.io/badge/-Weaviate-05122A?style=flat&logo=weaviate)&nbsp;
 ![Pinecone](https://img.shields.io/badge/-Pinecone-05122A?style=flat&logo=pinecone)&nbsp;
 
-## GitHub activity
-
-<p align="center">
-  <a href="https://git.io/streak-stats">
-    <img src="https://streak-stats.demolab.com/?user=mahmouddbelo&theme=tokyonight&hide_border=true&card_width=495" alt="Contribution streak">
-  </a>
-</p>
-<p align="center">
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=mahmouddbelo&hide_border=true&langs_count=5&show_icons=true&card_width=495&theme=tokyonight&hide=javascript,html,css" alt="Most used languages">
-  </a>
-</p>
+---
 
 <p align="center">Open to conversations about applied AI, computer vision and LLM products: reach me on <a href="https://www.linkedin.com/in/mahmoud-abdelaal-99bb47276/">LinkedIn</a>.</p>
