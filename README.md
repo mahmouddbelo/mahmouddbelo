@@ -1,80 +1,91 @@
-<img width="250" align="right" src="https://c.tenor.com/_DOBjnGspYAAAAAM/code-coding.gif">
+<h1 align="center">Mahmoud Abdelaal</h1>
 
-<h3 align="center">
-  Welcome to Mahmoud Abdelaal's profile!
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
-</h3>
+<p align="center"><b>AI Engineer</b> · Computer Vision · LLM Applications · ML Systems</p>
 
 <p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com/?lines=Machine+Learning+Engineer;Generative+AI+Specialist;LangChain+|+LLMs+|+Agents;Always+learning+new+things&font=Fira+Code&center=true&width=440&height=45&color=f75c7e&vCenter=true&size=22"></a>
-</p> 
+  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com/?lines=AI+Engineer;Computer+Vision+%7C+LLMs+%7C+RAG+%7C+Agents;From+model+training+to+production&font=Fira+Code&center=true&width=480&height=45&color=2DD4A7&vCenter=true&size=20"></a>
+</p>
 
-- 🏢 Machine Learning Engineer passionate about AI and data-driven solutions
-- 👨‍💻 Fourth-year CS student exploring cutting-edge AI technologies
-- 🌱 Currently specializing in: **LLMs, LangChain, RAG systems, and AI Agents**
-- 🔭 Working on: **Generative AI applications and scalable ML systems**
+<p align="center">
+  <a href="https://www.linkedin.com/in/mahmoud-abdelaal-99bb47276/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.instagram.com/mahmouddabdelaal/" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+</p>
 
-### Connect with Me :
+## About
 
-<a href="https://www.linkedin.com/in/mahmoud-abdelaal-99bb47276/" target="_blank"><img src="https://img.shields.io/badge/-Mahmoud-0077B5?style=for-the-badge&logo=Linkedin&logoColor=white"/></a>
-<a href="https://www.instagram.com/mahmouddabdelaal/" target="_blank"><img src="https://img.shields.io/badge/-Mahmoud-E4405F?style=for-the-badge&logo=Instagram&logoColor=white"/></a>
-<a href="https://twitter.com/yourhandle" target="_blank"><img src="https://img.shields.io/badge/-Mahmoud-1DA1F2?style=for-the-badge&logo=Twitter&logoColor=white"/></a>
+I design, train and ship AI systems end to end: from data and model training to the API, the web interface and the
+deployment that people use every day.
 
-### 🛠 &nbsp;Tech Stack
+- **Computer vision** – object detection, multi-camera vehicle tracking, licence-plate recognition (Arabic plates), OCR
+- **LLM applications** – retrieval-augmented generation, agents, structured extraction from documents
+- **ML engineering** – model evaluation, ONNX export, serving with FastAPI, Docker deployments
 
-#### Machine Learning & AI
+## What I work on
+
+| Area | What it involves |
+|---|---|
+| Real-time video analytics | Detection and tracking on live camera streams, plate reading, alarms and operator dashboards |
+| Document understanding | Reading IDs, licences and invoices into structured data, with human review built in |
+| LLM-powered products | RAG pipelines, tool-using agents, evaluation of model outputs before release |
+| Production ML | Benchmarks before every model change, monitoring, fallbacks when a model or service fails |
+
+## Selected public projects
+
+| Project | Summary |
+|---|---|
+| [Robberydetectionnn](https://github.com/mahmouddbelo/Robberydetectionnn) | AI-powered robbery detection from video using computer vision |
+| [PyTorch_CNN](https://github.com/mahmouddbelo/PyTorch_CNN) | Cotton disease classification with a PyTorch CNN, served through Flask |
+| [Fruit-Classification-Using-MobileNetV2-](https://github.com/mahmouddbelo/Fruit-Classification-Using-MobileNetV2-) | Transfer learning with MobileNetV2 in a Streamlit application |
+| [Advanced_ML_Architectures](https://github.com/mahmouddbelo/Advanced_ML_Architectures) | SVM, decision tree, ANN and CNN compared on numerical and image data |
+
+## Tech stack
+
+**Machine learning and AI**
+
 ![Python](https://img.shields.io/badge/-Python-05122A?style=flat&logo=python)&nbsp;
-![TensorFlow](https://img.shields.io/badge/-TensorFlow-05122A?style=flat&logo=tensorflow)&nbsp;
 ![PyTorch](https://img.shields.io/badge/-PyTorch-05122A?style=flat&logo=pytorch)&nbsp;
-![LangChain](https://img.shields.io/badge/-LangChain-05122A?style=flat&logo=langchain)&nbsp;
+![TensorFlow](https://img.shields.io/badge/-TensorFlow-05122A?style=flat&logo=tensorflow)&nbsp;
+![OpenCV](https://img.shields.io/badge/-OpenCV-05122A?style=flat&logo=opencv)&nbsp;
+![YOLO](https://img.shields.io/badge/-YOLO-05122A?style=flat&logo=ultralytics)&nbsp;
+![ONNX](https://img.shields.io/badge/-ONNX-05122A?style=flat&logo=onnx)&nbsp;
 ![HuggingFace](https://img.shields.io/badge/-HuggingFace-05122A?style=flat&logo=huggingface)&nbsp;
-![OpenAI](https://img.shields.io/badge/-OpenAI-05122A?style=flat&logo=openai)&nbsp;
+![LangChain](https://img.shields.io/badge/-LangChain-05122A?style=flat&logo=langchain)&nbsp;
 ![LlamaIndex](https://img.shields.io/badge/-LlamaIndex-05122A?style=flat&logo=llamaindex)&nbsp;
+![OpenAI](https://img.shields.io/badge/-OpenAI-05122A?style=flat&logo=openai)&nbsp;
 ![AutoGen](https://img.shields.io/badge/-AutoGen-05122A?style=flat&logo=autogen)&nbsp;
 
-#### Data & Deployment
+**Backend, data and deployment**
+
+![FastAPI](https://img.shields.io/badge/-FastAPI-05122A?style=flat&logo=fastapi)&nbsp;
+![Django](https://img.shields.io/badge/-Django-05122A?style=flat&logo=django)&nbsp;
+![Streamlit](https://img.shields.io/badge/-Streamlit-05122A?style=flat&logo=streamlit)&nbsp;
+![React](https://img.shields.io/badge/-React-05122A?style=flat&logo=react)&nbsp;
+![TypeScript](https://img.shields.io/badge/-TypeScript-05122A?style=flat&logo=typescript)&nbsp;
 ![Pandas](https://img.shields.io/badge/-Pandas-05122A?style=flat&logo=pandas)&nbsp;
 ![NumPy](https://img.shields.io/badge/-NumPy-05122A?style=flat&logo=numpy)&nbsp;
 ![Docker](https://img.shields.io/badge/-Docker-05122A?style=flat&logo=docker)&nbsp;
 ![Kubernetes](https://img.shields.io/badge/-Kubernetes-05122A?style=flat&logo=kubernetes)&nbsp;
 ![AWS](https://img.shields.io/badge/-AWS-05122A?style=flat&logo=amazon-aws)&nbsp;
-![FastAPI](https://img.shields.io/badge/-FastAPI-05122A?style=flat&logo=fastapi)&nbsp;
-![Streamlit](https://img.shields.io/badge/-Streamlit-05122A?style=flat&logo=streamlit)&nbsp;
-![Django](https://img.shields.io/badge/-Django-05122A?style=flat&logo=Django)&nbsp;
 
-#### Tools & Platforms
+**Tools**
+
 ![Git](https://img.shields.io/badge/-Git-05122A?style=flat&logo=git)&nbsp;
 ![GitHub](https://img.shields.io/badge/-GitHub-05122A?style=flat&logo=github)&nbsp;
 ![VS Code](https://img.shields.io/badge/-VSCode-05122A?style=flat&logo=visual-studio-code)&nbsp;
 ![Weaviate](https://img.shields.io/badge/-Weaviate-05122A?style=flat&logo=weaviate)&nbsp;
 ![Pinecone](https://img.shields.io/badge/-Pinecone-05122A?style=flat&logo=pinecone)&nbsp;
 
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,docker,fastapi,github,git,vscode,tensorflow,pytorch,aws,flask" />
-  </a>
-</p>
+## GitHub activity
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=mahmouddbelo&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
-</p>
-
-<p align="center">
-  </br>
   <a href="https://git.io/streak-stats">
-    <img src="https://streak-stats.demolab.com/?user=mahmouddbelo&theme=tokyonight&hide_border=true&card_width=495">
+    <img src="https://streak-stats.demolab.com/?user=mahmouddbelo&theme=tokyonight&hide_border=true&card_width=495" alt="Contribution streak">
   </a>
-  </br>
-  </br>
+</p>
+<p align="center">
   <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=mahmouddbelo&hide_border=true&langs_count=5&show_icons=true&card_width=495&theme=tokyonight&hide=javascript,html,css">
+    <img src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=mahmouddbelo&hide_border=true&langs_count=5&show_icons=true&card_width=495&theme=tokyonight&hide=javascript,html,css" alt="Most used languages">
   </a>
 </p>
 
-### 🔥 Current Focus Areas
-- Building LLM-powered applications with LangChain
-- Developing autonomous AI agents
-- Implementing RAG (Retrieval-Augmented Generation) systems
-- Optimizing model deployment with Docker and Kubernetes
-- Exploring multimodal AI systems
-
+<p align="center">Open to conversations about applied AI, computer vision and LLM products: reach me on <a href="https://www.linkedin.com/in/mahmoud-abdelaal-99bb47276/">LinkedIn</a>.</p>
